@@ -800,7 +800,7 @@ def _minimal_valid_report(root: Path, pages: list[str], name: str = "canary",
 def caso_reporte_schema(tmp: Path) -> tuple[int, int]:
     """The `report` gate now also runs `powerbi-report-author validate`.
 
-    Found against a real project (Bandex, 25-ago-2026): a `Tooltips` role
+    Found against a real project: a `Tooltips` role
     holding a bare `Column` instead of a `Measure`/`Aggregation` publishes
     through the Fabric service without error, and the field silently does not
     do what it was added for -- in that case, enabling drillthrough. The CLI
